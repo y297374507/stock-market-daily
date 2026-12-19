@@ -32,11 +32,6 @@
   中文：总结：Micron 是这条消息的主要观察对象。Micron 是主要个股信号，重点应看存储价格和 AI 服务器需求，而不只是泛泛看芯片股上涨。交易上需要把标题里的具体催化和盘面反应分开看：如果同业、期货和成交量同步确认，说明资金正在沿 AI 芯片链扩散；如果只有单一股票反应，持续性就要打折。实盘上还应观察期货开盘后的成交量、期权隐含波动率、龙头股是否带动同业，以及资金是否从指数权重股扩散到中小型成长股。如果消息只推动单一公司而板块没有跟随，趋势持续性会弱一些；如果半导体、软件、云计算和电力基础设施同时响应，说明市场正在交易更完整的 AI 资本开支链条。
   📰 [TIKR.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTWpaR0FYaURyTTk1UzdDeGVQeTZOb25QR0ZpdkZoQWtqX0RQRmMwdlJnYTFtQThCNlA2ZjZBZ0k3b3F5V1lDbWFldEpTaGpOX1VEMjVfR1VrQlJWY0R4eXQtTng4VDR4MlNyeWxNMl9oT25mZl9ocDdMLVF6TFVvTnpvNE1CVnJoZmQyeXIyVEdQUE1UTG96QkxOM1FkYlR3dWlCeFFLZW9EemNZNW4xQTNWc2JLSkFNMk5BQWZtX0c1QThsZEg3RTg1WWlyX0NUNWc?oc=5)
 
-- **[2026.12.19] TIKR.com — Warning for Nvidia Investors: OpenAI’s First Chip Beats Vera Rubin by Up to 17x on Performance per Watt**
-  English: Summary: TIKR.com is reporting a specific AI chips, memory, data centers, and semiconductor equipment story involving Nvidia. Peer moves show whether the trade is spreading through the AI-chip chain. The practical read-through is to compare the named stocks with Nasdaq futures, SOX-style semiconductor breadth, and opening volume. If the reaction spreads across peers, it supports a sector trade; if it stays isolated, it is more likely a short-term headline move.
-  中文：总结：Nvidia 是这条消息的主要观察对象。AMD、Intel、Qualcomm、Broadcom 或 Nvidia 等同业表现，可以判断资金是否在扩散到更完整的 AI 芯片链。交易上需要把标题里的具体催化和盘面反应分开看：如果同业、期货和成交量同步确认，说明资金正在沿 AI 芯片链扩散；如果只有单一股票反应，持续性就要打折。实盘上还应观察期货开盘后的成交量、期权隐含波动率、龙头股是否带动同业，以及资金是否从指数权重股扩散到中小型成长股。如果消息只推动单一公司而板块没有跟随，趋势持续性会弱一些；如果半导体、软件、云计算和电力基础设施同时响应，说明市场正在交易更完整的 AI 资本开支链条。
-  📰 [TIKR.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxONkRDWWJLSEdobC1uM3RXQmRYTWc0WUJVV3BsS0JWa0xXbVhUUXlNNGlRdWJRSHhmeGRiaWkwVFhDZ1plTVdOX0poeGp0R2M5TktSckJzVVZXTy1CU1loUWEwdW5ueDdtOWpyekVUbjZXTGpTdkFwNnZfeWZ0TWVrNnNpZDJMckllSlRyZXFKbG4telc4cm84bzhuWGEzY0g3YlptcEgtNlVhNzRmcm1Gc1c5UWxURUNweUR4UjBSUWM4NXFGaXc?oc=5)
-
 - **[2026.12.19] Stocks Down Under — US Stock Market Today: Dow Jones and Nasdaq Rally Despite Micron’s Earnings Sell-Off**
   English: Summary: Stocks Down Under is reporting a specific AI chips, memory, data centers, and semiconductor equipment story involving Micron. Nasdaq futures make the story relevant for growth-tech risk appetite. Micron earnings or guidance point to stronger AI-server memory demand. The price reaction is part of the news, so peer follow-through matters. The practical read-through is to compare the named stocks with Nasdaq futures, SOX-style semiconductor breadth, and opening volume. If the reaction spreads across peers, it supports a sector trade; if it stays isolated, it is more likely a short-term headline move.
   中文：总结：Micron 是这条消息的主要观察对象。Nasdaq 是主要传导对象，因此这不只是单一公司消息，也会影响成长科技股风险偏好；Micron 的财报或指引是核心催化，市场正在重新评估 AI 服务器和数据中心对存储芯片的需求；这类消息包含明确的股价反应，后续要看同业是否继续跟涨，而不是只看标题中的单日涨幅。交易上需要把标题里的具体催化和盘面反应分开看：如果同业、期货和成交量同步确认，说明资金正在沿 AI 芯片链扩散；如果只有单一股票反应，持续性就要打折。
@@ -47,17 +42,17 @@
   中文：总结：相关公司和板块 反映美股盘面或个股情绪正在发生变化。它的重点不只是指数涨跌，而是资金正在选择哪些行业、哪些主题以及哪些公司作为交易主线。后续应结合盘前期货、板块涨跌、成交量和分析师评级变化，判断这是短线情绪反弹，还是能够延续的产业趋势。实盘上还应观察期货开盘后的成交量、期权隐含波动率、龙头股是否带动同业，以及资金是否从指数权重股扩散到中小型成长股。如果消息只推动单一公司而板块没有跟随，趋势持续性会弱一些；如果半导体、软件、云计算和电力基础设施同时响应，说明市场正在交易更完整的 AI 资本开支链条。
   📰 [Upstox](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUmtGeUhKZE5nZmR5aWJQQV82elAxRkpYeFNmdjAtdnJsQUxIalo1ZnpLRnd3TkFTekthazhOcFQyWlBvTUktS2JiRW1QLUY0TmRpMDdvVlFuUWtVZHZ4bFM5Wm8yVEdNZ3lfeUtHN2FSdzF4bTh1Qlo5RllxZmFJcHNVUVV4NWxEZmlBRnN4U1djaDNJa1BsX2tUUXh3ZUk5MDBpYnBIUTlKS0E4VHJ5cHBTUHpMWHpiOEJVQldRYW12VHcwYnNwUHhQaEE4RDZsM05lZl80bXQ0VURrelRTel9uVVVjRFZGWkVnY005ZVFHVF9OTXc?oc=5)
 
+- **[2026.12.19] Yahoo! Finance Canada — NVIDIA Corporation (NVDA) Stock Price, News, Quote & History**
+  English: Summary: Yahoo! Finance Canada is reporting a specific AI chips, memory, data centers, and semiconductor equipment story involving Nvidia. Peer moves show whether the trade is spreading through the AI-chip chain. The practical read-through is to compare the named stocks with Nasdaq futures, SOX-style semiconductor breadth, and opening volume. If the reaction spreads across peers, it supports a sector trade; if it stays isolated, it is more likely a short-term headline move.
+  中文：总结：Nvidia 是这条消息的主要观察对象。AMD、Intel、Qualcomm、Broadcom 或 Nvidia 等同业表现，可以判断资金是否在扩散到更完整的 AI 芯片链。交易上需要把标题里的具体催化和盘面反应分开看：如果同业、期货和成交量同步确认，说明资金正在沿 AI 芯片链扩散；如果只有单一股票反应，持续性就要打折。实盘上还应观察期货开盘后的成交量、期权隐含波动率、龙头股是否带动同业，以及资金是否从指数权重股扩散到中小型成长股。如果消息只推动单一公司而板块没有跟随，趋势持续性会弱一些；如果半导体、软件、云计算和电力基础设施同时响应，说明市场正在交易更完整的 AI 资本开支链条。
+  📰 [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiUkFVX3lxTE51M3YyYUhDNzU1Y2Rjb1RZakJNc2s1NWlnbHBYS1RWTTJyNnpzNUFiUEVJQmRoSElldkd0Z3Bva0s1UURoUFpJcDVxZnRJZXdDcGc?oc=5)
+
 ## 🇯🇵 日本株式市場 / Japan Market
 
 - **[2026.12.20] ダイヤモンド・オンライン — 来週（12/21～25）の日経平均株価の予想レンジは、5万8000～6万3000円！ クリスマス休暇で売買高が減る中、内需関連株や出遅れ感の強い銘柄などに注目**
   日本語：要約：ダイヤモンド・オンラインの報道では、関連銘柄とセクターを中心に日本株の物色がどう広がるかが焦点です。半導体、AI、ソフトバンクグループ、輸出関連、金融などの主力株が同じ方向に動けば、日経平均やTOPIXの動きにも継続性が出やすくなります。一方で一部の値がさ株だけが上昇している場合は、市場全体の広がりが弱い可能性があります。次に見るべき点は、円相場、米国ハイテク株先物、出来高、海外投資家の買い姿勢です。決算やレーティング変更が材料の場合は、同業他社への波及も確認したいところです。指数寄与度の高い銘柄だけでなく、中小型株や内需株にも買いが広がるかを見ると、相場の持続力を判断しやすくなります。
   中文：总结：相关公司和板块 反映日本股市当天的行业轮动和个股表现。对日股来说，指数变化往往由半导体、汽车、金融、商社和 SoftBank 等权重股共同决定。需要结合日元走势、海外科技股表现、日银政策预期和外资买卖，判断行情是单日事件驱动，还是更广泛的趋势延续。实盘上还要结合日元汇率、外资买卖、美国科技股隔夜表现以及期货盘变化判断。如果日经上涨主要依赖少数半导体权重股，后续容易受海外芯片消息影响；如果汽车、金融、商社和中小盘也同步走强，说明市场宽度更健康。
   📰 [ダイヤモンド・オンライン](https://news.google.com/rss/articles/CBMiU0FVX3lxTE02N2Y0eC04MFZGaXhGWkFXQWVpOXZ4ekhLT294Skg3aEpQNVVIMzRVckRxam1EY3N3cFV2cThyNGlkYnhqLWhPX29oNHNjMEE4cEg4?oc=5)
-
-- **[2026.12.19] FX | 株式市場 | ファイナンス | 金融ニュース — 10年後も持つべき日本の大型株は？ 新NISAの人気13銘柄をAIで分析 - Investing.com**
-  日本語：要約：FX | 株式市場 | ファイナンス | 金融ニュースの報道では、関連銘柄とセクターを中心に日本株の物色がどう広がるかが焦点です。半導体、AI、ソフトバンクグループ、輸出関連、金融などの主力株が同じ方向に動けば、日経平均やTOPIXの動きにも継続性が出やすくなります。一方で一部の値がさ株だけが上昇している場合は、市場全体の広がりが弱い可能性があります。次に見るべき点は、円相場、米国ハイテク株先物、出来高、海外投資家の買い姿勢です。決算やレーティング変更が材料の場合は、同業他社への波及も確認したいところです。指数寄与度の高い銘柄だけでなく、中小型株や内需株にも買いが広がるかを見ると、相場の持続力を判断しやすくなります。
-  中文：总结：相关公司和板块 把日本市场的焦点集中到半导体和 AI 产业链。日股中东京电子、Advantest、Kioxia、SoftBank Group 等常被视为 AI 基础设施和全球芯片周期的映射。如果海外芯片业绩或 AI 资本开支继续超预期，日经指数可能继续由高权重半导体股推动；同时也要留意日元和海外资金流向。实盘上还要结合日元汇率、外资买卖、美国科技股隔夜表现以及期货盘变化判断。如果日经上涨主要依赖少数半导体权重股，后续容易受海外芯片消息影响；如果汽车、金融、商社和中小盘也同步走强，说明市场宽度更健康。
-  📰 [FX | 株式市場 | ファイナンス | 金融ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE44UlBlTk9FaFJIR3IxdGtGTmt3YndTX0F2NnBKYVo4WVNlTlVtbjRRWVFJb3AxWDdnOG9WQ01tckpuUEd0elU3OExmcFNtcGpzdTRLcDIwUUF2dDJ0TGFpQk03azNWTXYyeTNXaC1tRDE?oc=5)
 
 - **[2026.12.19] Howl.link — 📈アドバンテスト+4.94%で29,285円！日銀1.50%でも日経平均6万円回復の理由｜📈未来人FIRE🔥**
   日本語：要約：Howl.linkの報道では、関連銘柄とセクターを中心に日本株の物色がどう広がるかが焦点です。半導体、AI、ソフトバンクグループ、輸出関連、金融などの主力株が同じ方向に動けば、日経平均やTOPIXの動きにも継続性が出やすくなります。一方で一部の値がさ株だけが上昇している場合は、市場全体の広がりが弱い可能性があります。次に見るべき点は、円相場、米国ハイテク株先物、出来高、海外投資家の買い姿勢です。決算やレーティング変更が材料の場合は、同業他社への波及も確認したいところです。指数寄与度の高い銘柄だけでなく、中小型株や内需株にも買いが広がるかを見ると、相場の持続力を判断しやすくなります。
@@ -74,10 +69,15 @@
   中文：总结：相关公司和板块 把日本市场的焦点集中到半导体和 AI 产业链。日股中东京电子、Advantest、Kioxia、SoftBank Group 等常被视为 AI 基础设施和全球芯片周期的映射。如果海外芯片业绩或 AI 资本开支继续超预期，日经指数可能继续由高权重半导体股推动；同时也要留意日元和海外资金流向。实盘上还要结合日元汇率、外资买卖、美国科技股隔夜表现以及期货盘变化判断。如果日经上涨主要依赖少数半导体权重股，后续容易受海外芯片消息影响；如果汽车、金融、商社和中小盘也同步走强，说明市场宽度更健康。
   📰 [Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE8yMGdsS3hsYVlxNEFJWXJNLVFuMVlDLTFnRzRTNEY2RWdJY0xlSjYyUUdWOVd1QVZHXzRSYk5rczdreG9Za3VleVpfOGtZQzd1V1BCN2ZQNnI3NF9OQWRHTUxZNU1aT2dYZGlZaWdTVXRES3JtenJGdERyOUptREE?oc=5)
 
-- **[2026.12.19] BigGo ファイナンス — エヌビディア株価半減、Anthropic巨額赤字、米国のAIバブルは本当に崩壊するのか？**
-  日本語：要約：BigGo ファイナンスの報道では、関連銘柄とセクターを中心に日本株の物色がどう広がるかが焦点です。半導体、AI、ソフトバンクグループ、輸出関連、金融などの主力株が同じ方向に動けば、日経平均やTOPIXの動きにも継続性が出やすくなります。一方で一部の値がさ株だけが上昇している場合は、市場全体の広がりが弱い可能性があります。次に見るべき点は、円相場、米国ハイテク株先物、出来高、海外投資家の買い姿勢です。決算やレーティング変更が材料の場合は、同業他社への波及も確認したいところです。指数寄与度の高い銘柄だけでなく、中小型株や内需株にも買いが広がるかを見ると、相場の持続力を判断しやすくなります。
+- **[2026.12.19] 山陽新聞 — 東証、史上最高値から１万円下落 一時６万２０００円割れ**
+  日本語：要約：山陽新聞の報道では、関連銘柄とセクターを中心に日本株の物色がどう広がるかが焦点です。半導体、AI、ソフトバンクグループ、輸出関連、金融などの主力株が同じ方向に動けば、日経平均やTOPIXの動きにも継続性が出やすくなります。一方で一部の値がさ株だけが上昇している場合は、市場全体の広がりが弱い可能性があります。次に見るべき点は、円相場、米国ハイテク株先物、出来高、海外投資家の買い姿勢です。決算やレーティング変更が材料の場合は、同業他社への波及も確認したいところです。指数寄与度の高い銘柄だけでなく、中小型株や内需株にも買いが広がるかを見ると、相場の持続力を判断しやすくなります。
+  中文：总结：相关公司和板块 反映日本股市当天的行业轮动和个股表现。对日股来说，指数变化往往由半导体、汽车、金融、商社和 SoftBank 等权重股共同决定。需要结合日元走势、海外科技股表现、日银政策预期和外资买卖，判断行情是单日事件驱动，还是更广泛的趋势延续。实盘上还要结合日元汇率、外资买卖、美国科技股隔夜表现以及期货盘变化判断。如果日经上涨主要依赖少数半导体权重股，后续容易受海外芯片消息影响；如果汽车、金融、商社和中小盘也同步走强，说明市场宽度更健康。
+  📰 [山陽新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9COHZwbWlyeDNPbVZsWHc4eS1jejg0SnFhMXRmUmtOT2tfeFJUcXpWaTR5dWtTTzU2S3ZwUmk0R2tNNktWc3lPajNyX2I5WDlLeEVmMHJ4Yk9rV19hUFZBc0hSMTE2QzNSWGJ6WFpscGg?oc=5)
+
+- **[2026.12.19] 山陽新聞 — 東証大幅安、最高値から１万円安 ＡＩ、半導体関連株に売り膨らむ**
+  日本語：要約：山陽新聞の報道では、関連銘柄とセクターを中心に日本株の物色がどう広がるかが焦点です。半導体、AI、ソフトバンクグループ、輸出関連、金融などの主力株が同じ方向に動けば、日経平均やTOPIXの動きにも継続性が出やすくなります。一方で一部の値がさ株だけが上昇している場合は、市場全体の広がりが弱い可能性があります。次に見るべき点は、円相場、米国ハイテク株先物、出来高、海外投資家の買い姿勢です。決算やレーティング変更が材料の場合は、同業他社への波及も確認したいところです。指数寄与度の高い銘柄だけでなく、中小型株や内需株にも買いが広がるかを見ると、相場の持続力を判断しやすくなります。
   中文：总结：相关公司和板块 把日本市场的焦点集中到半导体和 AI 产业链。日股中东京电子、Advantest、Kioxia、SoftBank Group 等常被视为 AI 基础设施和全球芯片周期的映射。如果海外芯片业绩或 AI 资本开支继续超预期，日经指数可能继续由高权重半导体股推动；同时也要留意日元和海外资金流向。实盘上还要结合日元汇率、外资买卖、美国科技股隔夜表现以及期货盘变化判断。如果日经上涨主要依赖少数半导体权重股，后续容易受海外芯片消息影响；如果汽车、金融、商社和中小盘也同步走强，说明市场宽度更健康。
-  📰 [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE1tMEo0c0g2b2pFUmFWNk1INVBkOEhZaUhoWk1QampUZElvLThhSjhxZHAwbGlfTktEUXkxS2FaaGRaWGtmQ0FuY0NiNlJlRUxTNXJUMzRtU25QRGVOUVdsemI0WHdxYWd5X2p3S2JEZ1ZEaGlt?oc=5)
+  📰 [山陽新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOGRETlN3VDk5YzdkeHZYbTNQejVQNGxkaG9QcUU5NlFJNWlUYkVLLXFqRmN3S2Z4cnFLZDdFSGdvc3hOOHU5NHVyelN0YUUwcF9fbEwwUER1WTI5OTBLQ2ZaUTZwNVZJdDUzSDZCZXQtVVJ1TWg0WmdrN0hxRk1nTGhrWDN0VkVD?oc=5)
 
 - **[2026.12.19] BigGo ファイナンス — TS Lombard、AI株の売りは行き過ぎと指摘 米国株をオーバーウエートに引き上げ**
   日本語：要約：BigGo ファイナンスの報道では、関連銘柄とセクターを中心に日本株の物色がどう広がるかが焦点です。半導体、AI、ソフトバンクグループ、輸出関連、金融などの主力株が同じ方向に動けば、日経平均やTOPIXの動きにも継続性が出やすくなります。一方で一部の値がさ株だけが上昇している場合は、市場全体の広がりが弱い可能性があります。次に見るべき点は、円相場、米国ハイテク株先物、出来高、海外投資家の買い姿勢です。決算やレーティング変更が材料の場合は、同業他社への波及も確認したいところです。指数寄与度の高い銘柄だけでなく、中小型株や内需株にも買いが広がるかを見ると、相場の持続力を判断しやすくなります。
