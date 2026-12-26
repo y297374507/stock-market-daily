@@ -77,7 +77,7 @@
 - **[2026.12.26] 山陽新聞 — 東証大幅安、最高値から１万円安 ＡＩ、半導体関連株に売り膨らむ**
   日本語：要約：山陽新聞の報道では、関連銘柄とセクターを中心に日本株の物色がどう広がるかが焦点です。半導体、AI、ソフトバンクグループ、輸出関連、金融などの主力株が同じ方向に動けば、日経平均やTOPIXの動きにも継続性が出やすくなります。一方で一部の値がさ株だけが上昇している場合は、市場全体の広がりが弱い可能性があります。次に見るべき点は、円相場、米国ハイテク株先物、出来高、海外投資家の買い姿勢です。決算やレーティング変更が材料の場合は、同業他社への波及も確認したいところです。指数寄与度の高い銘柄だけでなく、中小型株や内需株にも買いが広がるかを見ると、相場の持続力を判断しやすくなります。
   中文：总结：相关公司和板块 把日本市场的焦点集中到半导体和 AI 产业链。日股中东京电子、Advantest、Kioxia、SoftBank Group 等常被视为 AI 基础设施和全球芯片周期的映射。如果海外芯片业绩或 AI 资本开支继续超预期，日经指数可能继续由高权重半导体股推动；同时也要留意日元和海外资金流向。实盘上还要结合日元汇率、外资买卖、美国科技股隔夜表现以及期货盘变化判断。如果日经上涨主要依赖少数半导体权重股，后续容易受海外芯片消息影响；如果汽车、金融、商社和中小盘也同步走强，说明市场宽度更健康。
-  📰 [山陽新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE5mcG9vRlV1d2Q1QVdGZzloYXhJNGhCN0t1X210QzFkLWkwbzRJS0J1UHpvS3dfaC1JUldwYTlwR0ZreV9jV1BFMWExdUtUZVpVWk15ODJ1QnQwLThaVno3R2RPZEZrN3RKeEFUTmtudw?oc=5)
+  📰 [山陽新聞](https://news.google.com/rss/articles/CBMickFVX3lxTFA2ZDZLRS11UlhYU1VaMFJIaEIxbG9ueXgtVGlabnZ3WXV5Nzcza1RwWnl3SDlyTFhDXzU3X25SN1lxUFNkZGxBQkdyYUVTSm9zRXY1QkpoWDZfQ2xlTWxER05SejFpcHJWbVZmYTR1Mmdpdw?oc=5)
 
 - **[2026.12.26] BigGo ファイナンス — 日経平均0.6%下落、テクノロジー株の重荷と原油・債券の安定**
   日本語：要約：BigGo ファイナンスの報道では、関連銘柄とセクターを中心に日本株の物色がどう広がるかが焦点です。半導体、AI、ソフトバンクグループ、輸出関連、金融などの主力株が同じ方向に動けば、日経平均やTOPIXの動きにも継続性が出やすくなります。一方で一部の値がさ株だけが上昇している場合は、市場全体の広がりが弱い可能性があります。次に見るべき点は、円相場、米国ハイテク株先物、出来高、海外投資家の買い姿勢です。決算やレーティング変更が材料の場合は、同業他社への波及も確認したいところです。指数寄与度の高い銘柄だけでなく、中小型株や内需株にも買いが広がるかを見ると、相場の持続力を判断しやすくなります。
@@ -91,15 +91,20 @@
 
 ## 🌍 宏观经济与投资 / Macro & Investment
 
+- **[2026.12.27] JournalArta — Citi sees ¥150 yen if Fed cuts rates in 2027**
+  English: Summary: JournalArta highlights a cross-asset signal tied to the relevant assets and sectors. This matters because rates, currencies, commodities, and crypto all change the discount-rate and liquidity backdrop for risk assets. Watch the relevant assets and sectors together with Treasury yields, USD/JPY, oil, gold, and major equity futures. If these indicators reinforce each other, the stock-market trend has stronger confirmation; if they diverge, investors may be rotating between growth, defensives, inflation hedges, and cash.
+  中文：总结：相关公司和板块 正在影响美元、日元、美债收益率和全球风险资产定价。利率和汇率变化会通过折现率、企业融资成本和跨境资金流影响股票估值，尤其是高估值科技股和出口导向型日股。后续要观察 Fed 预期、美债收益率曲线、USD/JPY 以及黄金和比特币等避险/风险资产是否同步确认。实盘上要看该宏观信号是否同时影响美元、利率、商品和股指。如果美元与美债收益率继续上行，高估值科技股可能承压；如果黄金、原油或比特币与股市出现背离，则说明市场对通胀、避险或流动性的判断还不一致。
+  📰 [JournalArta](https://news.google.com/rss/articles/CBMitAFBVV95cUxQeGljVkt3SWE1elFUZ19oX0lSWDBFc200MHhqRkhSNlJCOWg3T3hpSDFsOHZCTlg0VlNqMUNhQnVlbFhxdlg3Tk1ZdWZqRzVENjZJRnNUUjNzMUw4Y2pmZWFaRW9CMHIwdVhZWGpSVEFsdWhnNFU3MHA1dmlweVpNOUxEYVhfelVVM0JwS05mMDlaZ3VzZGxoT3REVXBJcjZZMnA4UmppMWtrN296Wkl4YTBTLUc?oc=5)
+
+- **[2026.12.27] FinanceFeeds — US Warship Off Cuba: What Two Saturday Strikes This Year Did to Oil, Stocks and Bitcoin**
+  English: Summary: FinanceFeeds highlights a cross-asset signal tied to Oil, Bitcoin. This matters because rates, currencies, commodities, and crypto all change the discount-rate and liquidity backdrop for risk assets. Watch Oil, Bitcoin together with Treasury yields, USD/JPY, oil, gold, and major equity futures. If these indicators reinforce each other, the stock-market trend has stronger confirmation; if they diverge, investors may be rotating between growth, defensives, inflation hedges, and cash.
+  中文：总结：Oil、Bitcoin 属于需要和股市一起观察的跨资产信号。原油、黄金和比特币的变化会反映通胀预期、避险需求和风险偏好，对能源股、资源股、科技股估值和美元走势都有间接影响。如果这些资产与股指同向或背离，往往能提示市场是在交易增长、通胀，还是避险。实盘上要看该宏观信号是否同时影响美元、利率、商品和股指。如果美元与美债收益率继续上行，高估值科技股可能承压；如果黄金、原油或比特币与股市出现背离，则说明市场对通胀、避险或流动性的判断还不一致。
+  📰 [FinanceFeeds](https://news.google.com/rss/articles/CBMibEFVX3lxTE45UHA1THdkemxJNmh2cV84X2EwYWdsQlhpNlVjQXhUbHZaLV9tMC12X1Y4UlV4V3FkZU5PMWxnTjF5Y0dJMldhNlBWS0RraDBZakQtamhFRzNmQ3UyeEJyTzh3ckh1Y2pHMnhKWQ?oc=5)
+
 - **[2026.12.27] 24/7 Wall St. — The U.S. Dollar's 8-Week Winning Streak Just Ended. Its Best Year Since 2022 Is Still Within Reach.**
   English: Summary: 24/7 Wall St. highlights a cross-asset signal tied to the relevant assets and sectors. This matters because rates, currencies, commodities, and crypto all change the discount-rate and liquidity backdrop for risk assets. Watch the relevant assets and sectors together with Treasury yields, USD/JPY, oil, gold, and major equity futures. If these indicators reinforce each other, the stock-market trend has stronger confirmation; if they diverge, investors may be rotating between growth, defensives, inflation hedges, and cash.
   中文：总结：相关公司和板块 正在影响美元、日元、美债收益率和全球风险资产定价。利率和汇率变化会通过折现率、企业融资成本和跨境资金流影响股票估值，尤其是高估值科技股和出口导向型日股。后续要观察 Fed 预期、美债收益率曲线、USD/JPY 以及黄金和比特币等避险/风险资产是否同步确认。实盘上要看该宏观信号是否同时影响美元、利率、商品和股指。如果美元与美债收益率继续上行，高估值科技股可能承压；如果黄金、原油或比特币与股市出现背离，则说明市场对通胀、避险或流动性的判断还不一致。
   📰 [24/7 Wall St.](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOLTZ2VFNLWnd4MDZJQVVoYjV0TFl6dXlJTGRBNXk1Z1VDcEFIcFI0NXhWNl9VTVFlSDFxOEMyaXlQYWJIZDJ2TmFQck9JZVJ3UGwwazROYU14WDd6N3VJWDd5SmJuOExVSDFHa1pxUGF5dnZkZFdxT0cteTlYRk5LUEV5N2l3Y0JBSDI2cXhwSWlKTDctVlU5ZXFrcnB1V1dIemotX0NiOUhlaUo3SlVJeDZLMTdVZkE4UTlhSkt2ZnpRbTQ1UGg1bEt5ODllam9tNURJQ3JR?oc=5)
-
-- **[2026.12.26] PrimeXBT — Bitcoin’s Recovery Toward $50,000 Lacks Spot Demand as Futures Positions Grow**
-  English: Summary: PrimeXBT highlights a cross-asset signal tied to Bitcoin. This matters because rates, currencies, commodities, and crypto all change the discount-rate and liquidity backdrop for risk assets. Watch Bitcoin together with Treasury yields, USD/JPY, oil, gold, and major equity futures. If these indicators reinforce each other, the stock-market trend has stronger confirmation; if they diverge, investors may be rotating between growth, defensives, inflation hedges, and cash.
-  中文：总结：Bitcoin 属于需要和股市一起观察的跨资产信号。原油、黄金和比特币的变化会反映通胀预期、避险需求和风险偏好，对能源股、资源股、科技股估值和美元走势都有间接影响。如果这些资产与股指同向或背离，往往能提示市场是在交易增长、通胀，还是避险。实盘上要看该宏观信号是否同时影响美元、利率、商品和股指。如果美元与美债收益率继续上行，高估值科技股可能承压；如果黄金、原油或比特币与股市出现背离，则说明市场对通胀、避险或流动性的判断还不一致。
-  📰 [PrimeXBT](https://news.google.com/rss/articles/CBMiowFBVV95cUxOMUNYYUJ4VTg2bkNRMlFiLXE4Tlh2LVU1OXRoaUVvbWQxMFctVTQyZzhPY0Q2UE5SeWtmZ1EtZlJVYTRpbzlhaS1DMFkwRTBDM1BaSUs0RWQ3MGxPN1BCd3YyNTU2cTJsSnFHYWt2NEphNFJnUXE4SnhtRUh0VV9wekd6b1dZNS0wSXBqMTRWRHF3NVRKLXpNVFFpMWVSelN5aE1Z?oc=5)
 
 - **[2026.12.26] BigGo Finance — Three Focal Points for the New Year Market: Yaskawa Electric Earnings, U.S. Employment Report, and CES**
   English: Summary: BigGo Finance highlights a cross-asset signal tied to the relevant assets and sectors. This matters because rates, currencies, commodities, and crypto all change the discount-rate and liquidity backdrop for risk assets. Watch the relevant assets and sectors together with Treasury yields, USD/JPY, oil, gold, and major equity futures. If these indicators reinforce each other, the stock-market trend has stronger confirmation; if they diverge, investors may be rotating between growth, defensives, inflation hedges, and cash.
@@ -125,11 +130,6 @@
   English: Summary: The Economic Times highlights a cross-asset signal tied to the relevant assets and sectors. This matters because rates, currencies, commodities, and crypto all change the discount-rate and liquidity backdrop for risk assets. Watch the relevant assets and sectors together with Treasury yields, USD/JPY, oil, gold, and major equity futures. If these indicators reinforce each other, the stock-market trend has stronger confirmation; if they diverge, investors may be rotating between growth, defensives, inflation hedges, and cash.
   中文：总结：相关公司和板块 提供了判断股市趋势的背景变量。它需要和指数、行业轮动、汇率、利率和商品价格一起观察，才能判断资金是在追逐风险，还是降低仓位。对当天交易来说，最重要的是看该信号是否被美股科技股、日股半导体股和美元日元走势共同验证。实盘上要看该宏观信号是否同时影响美元、利率、商品和股指。如果美元与美债收益率继续上行，高估值科技股可能承压；如果黄金、原油或比特币与股市出现背离，则说明市场对通胀、避险或流动性的判断还不一致。
   📰 [The Economic Times](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVjYxM2ItNlE3dHlGeHVqYUNRS1dmTmJEZkVrN1p6cGJHQ2NGV1ZhNUpLUVZCVTRObU5LdERZaHpERzlqZFVlYXh5V1NTYUZJSjMzaFBTYnBWVS1tNnlzTWNCR04wQ29kUlpob3J4NTV6UC1mcXZuMHhaa2VJVEwyakJpRnZzc2EtMGI5OGdRX0x4cHl4RFRRNmVLMHVXV3U0SzJ1TGQ2dmFtRmxRRVBZbkdxS1ZwMTg5WF9wazgzb0VPa3RkNFlaZU84cFhWSG5QU051M2VQcw?oc=5)
-
-- **[2026.12.26] www.stonex.com — Fed Forecasts Two Hikes for 2027, Cuts Thereafter**
-  English: Summary: www.stonex.com highlights a cross-asset signal tied to the relevant assets and sectors. This matters because rates, currencies, commodities, and crypto all change the discount-rate and liquidity backdrop for risk assets. Watch the relevant assets and sectors together with Treasury yields, USD/JPY, oil, gold, and major equity futures. If these indicators reinforce each other, the stock-market trend has stronger confirmation; if they diverge, investors may be rotating between growth, defensives, inflation hedges, and cash.
-  中文：总结：相关公司和板块 正在影响美元、日元、美债收益率和全球风险资产定价。利率和汇率变化会通过折现率、企业融资成本和跨境资金流影响股票估值，尤其是高估值科技股和出口导向型日股。后续要观察 Fed 预期、美债收益率曲线、USD/JPY 以及黄金和比特币等避险/风险资产是否同步确认。实盘上要看该宏观信号是否同时影响美元、利率、商品和股指。如果美元与美债收益率继续上行，高估值科技股可能承压；如果黄金、原油或比特币与股市出现背离，则说明市场对通胀、避险或流动性的判断还不一致。
-  📰 [www.stonex.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxOdXRhRXY2bTc1ZEdVbE5tMW93eG1MRzVVbmlhcWp1T013NVQ2cmNESlFzUkdSZWxYNnBtTTdkcUJfcFNKeV80U0dzeGd1NWRua09YUnRyaEFCekN0V3hMVGw4MFBpQnkxN094eEN3UlFmd3V6bmZGSnhtd2lrbHRwb3FzLTdCVzZVck9wbk9qbmVxQTd5cVUzOTNkZW8?oc=5)
 
 ---
 ※Stock Market Daily Digest | 2026.12.27
