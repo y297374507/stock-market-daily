@@ -49,11 +49,6 @@
 
 ## 🇯🇵 日本株式市場 / Japan Market
 
-- **[2027.01.01] 山陽新聞 — 東証、史上最高値から１万円下落 一時６万２０００円割れ**
-  日本語：要約：山陽新聞の報道では、関連銘柄とセクターを中心に日本株の物色がどう広がるかが焦点です。半導体、AI、ソフトバンクグループ、輸出関連、金融などの主力株が同じ方向に動けば、日経平均やTOPIXの動きにも継続性が出やすくなります。一方で一部の値がさ株だけが上昇している場合は、市場全体の広がりが弱い可能性があります。次に見るべき点は、円相場、米国ハイテク株先物、出来高、海外投資家の買い姿勢です。決算やレーティング変更が材料の場合は、同業他社への波及も確認したいところです。指数寄与度の高い銘柄だけでなく、中小型株や内需株にも買いが広がるかを見ると、相場の持続力を判断しやすくなります。
-  中文：总结：相关公司和板块 反映日本股市当天的行业轮动和个股表现。对日股来说，指数变化往往由半导体、汽车、金融、商社和 SoftBank 等权重股共同决定。需要结合日元走势、海外科技股表现、日银政策预期和外资买卖，判断行情是单日事件驱动，还是更广泛的趋势延续。实盘上还要结合日元汇率、外资买卖、美国科技股隔夜表现以及期货盘变化判断。如果日经上涨主要依赖少数半导体权重股，后续容易受海外芯片消息影响；如果汽车、金融、商社和中小盘也同步走强，说明市场宽度更健康。
-  📰 [山陽新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTFBKYW1aclNRNkVfVmpqMVdUZXpLaDJrNVNlaWtVakZ5QWlGNTR1NVRWLVRISjI1aFZxN3g5SWw5MkR0Nk16XzNzR3Vab0p3dDQ0MUM0dUVNclFjMzktY2Z4clpJZFFTQTRkbUJVSkU1TQ?oc=5)
-
 - **[2026.12.31] BigGo ファイナンス — 日経平均、半月ぶり6万円台回復 AI・半導体株に買い戻し**
   日本語：要約：BigGo ファイナンスの報道では、関連銘柄とセクターを中心に日本株の物色がどう広がるかが焦点です。半導体、AI、ソフトバンクグループ、輸出関連、金融などの主力株が同じ方向に動けば、日経平均やTOPIXの動きにも継続性が出やすくなります。一方で一部の値がさ株だけが上昇している場合は、市場全体の広がりが弱い可能性があります。次に見るべき点は、円相場、米国ハイテク株先物、出来高、海外投資家の買い姿勢です。決算やレーティング変更が材料の場合は、同業他社への波及も確認したいところです。指数寄与度の高い銘柄だけでなく、中小型株や内需株にも買いが広がるかを見ると、相場の持続力を判断しやすくなります。
   中文：总结：相关公司和板块 把日本市场的焦点集中到半导体和 AI 产业链。日股中东京电子、Advantest、Kioxia、SoftBank Group 等常被视为 AI 基础设施和全球芯片周期的映射。如果海外芯片业绩或 AI 资本开支继续超预期，日经指数可能继续由高权重半导体股推动；同时也要留意日元和海外资金流向。实盘上还要结合日元汇率、外资买卖、美国科技股隔夜表现以及期货盘变化判断。如果日经上涨主要依赖少数半导体权重股，后续容易受海外芯片消息影响；如果汽车、金融、商社和中小盘也同步走强，说明市场宽度更健康。
@@ -64,30 +59,35 @@
   中文：总结：相关公司和板块 把日本市场的焦点集中到半导体和 AI 产业链。日股中东京电子、Advantest、Kioxia、SoftBank Group 等常被视为 AI 基础设施和全球芯片周期的映射。如果海外芯片业绩或 AI 资本开支继续超预期，日经指数可能继续由高权重半导体股推动；同时也要留意日元和海外资金流向。实盘上还要结合日元汇率、外资买卖、美国科技股隔夜表现以及期货盘变化判断。如果日经上涨主要依赖少数半导体权重股，后续容易受海外芯片消息影响；如果汽车、金融、商社和中小盘也同步走强，说明市场宽度更健康。
   📰 [BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTE9HTDd4UzNtdVVtMWE1SHdtSEJYbldrcDdIS3NyZ2xoNlU3b1RISUdpdjYwcHUxOGpuVHpmR2VFelcxUXpxSEkwVlhXNHljRC1INmNlWVNWMGxGNGEtcmwydldGaFdheXMwZi1GYUZPbV96NkVH?oc=5)
 
+- **[2026.12.31] 山陽新聞 — 東証、史上最高値から１万円下落 一時６万２０００円割れ**
+  日本語：要約：山陽新聞の報道では、関連銘柄とセクターを中心に日本株の物色がどう広がるかが焦点です。半導体、AI、ソフトバンクグループ、輸出関連、金融などの主力株が同じ方向に動けば、日経平均やTOPIXの動きにも継続性が出やすくなります。一方で一部の値がさ株だけが上昇している場合は、市場全体の広がりが弱い可能性があります。次に見るべき点は、円相場、米国ハイテク株先物、出来高、海外投資家の買い姿勢です。決算やレーティング変更が材料の場合は、同業他社への波及も確認したいところです。指数寄与度の高い銘柄だけでなく、中小型株や内需株にも買いが広がるかを見ると、相場の持続力を判断しやすくなります。
+  中文：总结：相关公司和板块 反映日本股市当天的行业轮动和个股表现。对日股来说，指数变化往往由半导体、汽车、金融、商社和 SoftBank 等权重股共同决定。需要结合日元走势、海外科技股表现、日银政策预期和外资买卖，判断行情是单日事件驱动，还是更广泛的趋势延续。实盘上还要结合日元汇率、外资买卖、美国科技股隔夜表现以及期货盘变化判断。如果日经上涨主要依赖少数半导体权重股，后续容易受海外芯片消息影响；如果汽车、金融、商社和中小盘也同步走强，说明市场宽度更健康。
+  📰 [山陽新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV1cwako3dWMwLUUweE5sRUJ2NUV5cW16X1NrWjd3Z3hqYTFLSmRyMmlJT1FPYzAyZ3VOWWt3S014R3NlazBiUGE5MEwxMFRTdnVJaEpiN0RqQWxmNFQ3ZlZSZFNlMDAyYUhRV2lTWjIyNnlwWWVfRDVzM1RGSnFranZNWUNvTHA4?oc=5)
+
+- **[2026.12.31] 山陽新聞 — 東証大幅安、最高値から１万円安 ＡＩ、半導体関連株に売り膨らむ**
+  日本語：要約：山陽新聞の報道では、関連銘柄とセクターを中心に日本株の物色がどう広がるかが焦点です。半導体、AI、ソフトバンクグループ、輸出関連、金融などの主力株が同じ方向に動けば、日経平均やTOPIXの動きにも継続性が出やすくなります。一方で一部の値がさ株だけが上昇している場合は、市場全体の広がりが弱い可能性があります。次に見るべき点は、円相場、米国ハイテク株先物、出来高、海外投資家の買い姿勢です。決算やレーティング変更が材料の場合は、同業他社への波及も確認したいところです。指数寄与度の高い銘柄だけでなく、中小型株や内需株にも買いが広がるかを見ると、相場の持続力を判断しやすくなります。
+  中文：总结：相关公司和板块 把日本市场的焦点集中到半导体和 AI 产业链。日股中东京电子、Advantest、Kioxia、SoftBank Group 等常被视为 AI 基础设施和全球芯片周期的映射。如果海外芯片业绩或 AI 资本开支继续超预期，日经指数可能继续由高权重半导体股推动；同时也要留意日元和海外资金流向。实盘上还要结合日元汇率、外资买卖、美国科技股隔夜表现以及期货盘变化判断。如果日经上涨主要依赖少数半导体权重股，后续容易受海外芯片消息影响；如果汽车、金融、商社和中小盘也同步走强，说明市场宽度更健康。
+  📰 [山陽新聞](https://news.google.com/rss/articles/CBMickFVX3lxTFA2ZDZLRS11UlhYU1VaMFJIaEIxbG9ueXgtVGlabnZ3WXV5Nzcza1RwWnl3SDlyTFhDXzU3X25SN1lxUFNkZGxBQkdyYUVTSm9zRXY1QkpoWDZfQ2xlTWxER05SejFpcHJWbVZmYTR1Mmdpdw?oc=5)
+
 - **[2026.12.31] 山陽新聞 — 東証続伸、終値で６万円を回復 半導体関連銘柄に買い戻し**
   日本語：要約：山陽新聞の報道では、関連銘柄とセクターを中心に日本株の物色がどう広がるかが焦点です。半導体、AI、ソフトバンクグループ、輸出関連、金融などの主力株が同じ方向に動けば、日経平均やTOPIXの動きにも継続性が出やすくなります。一方で一部の値がさ株だけが上昇している場合は、市場全体の広がりが弱い可能性があります。次に見るべき点は、円相場、米国ハイテク株先物、出来高、海外投資家の買い姿勢です。決算やレーティング変更が材料の場合は、同業他社への波及も確認したいところです。指数寄与度の高い銘柄だけでなく、中小型株や内需株にも買いが広がるかを見ると、相場の持続力を判断しやすくなります。
   中文：总结：相关公司和板块 把日本市场的焦点集中到半导体和 AI 产业链。日股中东京电子、Advantest、Kioxia、SoftBank Group 等常被视为 AI 基础设施和全球芯片周期的映射。如果海外芯片业绩或 AI 资本开支继续超预期，日经指数可能继续由高权重半导体股推动；同时也要留意日元和海外资金流向。实盘上还要结合日元汇率、外资买卖、美国科技股隔夜表现以及期货盘变化判断。如果日经上涨主要依赖少数半导体权重股，后续容易受海外芯片消息影响；如果汽车、金融、商社和中小盘也同步走强，说明市场宽度更健康。
-  📰 [山陽新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNXQ5b0xqbV9HTi1nN2JiMnlqM1RxVzVYaF9aNDZtZVcwM3RpU0p3QWVxcVhHQ3FQeTkwRi1QMThMRzlja2xPQkVKWW1KREV2T01pYXlOQ0cycFg5RnhwU2NuaGE1WXZyTEF4UktQRmtva3JXdjVIVGhuRktlWW42SUZTc29WalVF?oc=5)
-
-- **[2026.12.31] Howl.Link — ビットコイン、年末に5万ドル突破で歓喜の嵐、量子耐性期待も高まる**
-  日本語：要約：Howl.Linkの報道では、関連銘柄とセクターを中心に日本株の物色がどう広がるかが焦点です。半導体、AI、ソフトバンクグループ、輸出関連、金融などの主力株が同じ方向に動けば、日経平均やTOPIXの動きにも継続性が出やすくなります。一方で一部の値がさ株だけが上昇している場合は、市場全体の広がりが弱い可能性があります。次に見るべき点は、円相場、米国ハイテク株先物、出来高、海外投資家の買い姿勢です。決算やレーティング変更が材料の場合は、同業他社への波及も確認したいところです。指数寄与度の高い銘柄だけでなく、中小型株や内需株にも買いが広がるかを見ると、相場の持続力を判断しやすくなります。
-  中文：总结：相关公司和板块 反映日本股市当天的行业轮动和个股表现。对日股来说，指数变化往往由半导体、汽车、金融、商社和 SoftBank 等权重股共同决定。需要结合日元走势、海外科技股表现、日银政策预期和外资买卖，判断行情是单日事件驱动，还是更广泛的趋势延续。实盘上还要结合日元汇率、外资买卖、美国科技股隔夜表现以及期货盘变化判断。如果日经上涨主要依赖少数半导体权重股，后续容易受海外芯片消息影响；如果汽车、金融、商社和中小盘也同步走强，说明市场宽度更健康。
-  📰 [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5MeHAwQ3REMGFiUzNnZS1keGVXaHB4VTFVOXhzcjg4RGV5cFlsUzBRUElBM3N2eFlXQzBJ?oc=5)
+  📰 [山陽新聞](https://news.google.com/rss/articles/CBMie0FVX3lxTFBHcUNNQjFzbFFpbldkN24tR05wMEZtVkRhaVQ5Yl9WVl9nbjJLTmFHVnFCVENEMTVmMGNUMU5SRG9Nak1QM280YnhxQ3I1Ykp6c0Qtc05wZVh0V2E5NGFDN3p1VHZBcFVnQlpLdnRPMHJjbVBEWHdzaG8yaw?oc=5)
 
 - **[2026.12.31] みんかぶ — 株式市場ゆく年くる年、振り返り＆2027年相場見通し ＜年末特別企画＞ 投稿日時： 2026/12/31 08:00[株探]**
   日本語：要約：みんかぶの報道では、関連銘柄とセクターを中心に日本株の物色がどう広がるかが焦点です。半導体、AI、ソフトバンクグループ、輸出関連、金融などの主力株が同じ方向に動けば、日経平均やTOPIXの動きにも継続性が出やすくなります。一方で一部の値がさ株だけが上昇している場合は、市場全体の広がりが弱い可能性があります。次に見るべき点は、円相場、米国ハイテク株先物、出来高、海外投資家の買い姿勢です。決算やレーティング変更が材料の場合は、同業他社への波及も確認したいところです。指数寄与度の高い銘柄だけでなく、中小型株や内需株にも買いが広がるかを見ると、相場の持続力を判断しやすくなります。
   中文：总结：相关公司和板块 反映日本股市当天的行业轮动和个股表现。对日股来说，指数变化往往由半导体、汽车、金融、商社和 SoftBank 等权重股共同决定。需要结合日元走势、海外科技股表现、日银政策预期和外资买卖，判断行情是单日事件驱动，还是更广泛的趋势延续。实盘上还要结合日元汇率、外资买卖、美国科技股隔夜表现以及期货盘变化判断。如果日经上涨主要依赖少数半导体权重股，后续容易受海外芯片消息影响；如果汽车、金融、商社和中小盘也同步走强，说明市场宽度更健康。
   📰 [みんかぶ](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9kdWt1UDk1SFNXQ0x6TVJEVjY1MUNXZnRkbURqaDhWVU1kTHUxU1U4UjJPRGQ5MTlfeFUxRTVXVWNXeU1MUlE?oc=5)
 
+- **[2026.12.31] 株探 — 株式市場ゆく年くる年、振り返り＆2027年相場見通し ＜年末特別企画＞**
+  日本語：要約：株探の報道では、関連銘柄とセクターを中心に日本株の物色がどう広がるかが焦点です。半導体、AI、ソフトバンクグループ、輸出関連、金融などの主力株が同じ方向に動けば、日経平均やTOPIXの動きにも継続性が出やすくなります。一方で一部の値がさ株だけが上昇している場合は、市場全体の広がりが弱い可能性があります。次に見るべき点は、円相場、米国ハイテク株先物、出来高、海外投資家の買い姿勢です。決算やレーティング変更が材料の場合は、同業他社への波及も確認したいところです。指数寄与度の高い銘柄だけでなく、中小型株や内需株にも買いが広がるかを見ると、相場の持続力を判断しやすくなります。
+  中文：总结：相关公司和板块 反映日本股市当天的行业轮动和个股表现。对日股来说，指数变化往往由半导体、汽车、金融、商社和 SoftBank 等权重股共同决定。需要结合日元走势、海外科技股表现、日银政策预期和外资买卖，判断行情是单日事件驱动，还是更广泛的趋势延续。实盘上还要结合日元汇率、外资买卖、美国科技股隔夜表现以及期货盘变化判断。如果日经上涨主要依赖少数半导体权重股，后续容易受海外芯片消息影响；如果汽车、金融、商社和中小盘也同步走强，说明市场宽度更健康。
+  📰 [株探](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfc0hVUFhJc19lWUtDNXBOYjlXTFZtWG9IYjRhZGo5MUpXcTlTdWZjbUZ5Q2xDR3hMR3NWQnRUcmx3MGljTFd2SFhJVlhlM3gxcEgwVW9lZWlpRC1LeHVaag?oc=5)
+
 - **[2026.12.31] Yahoo!ニュース — オルカンでもS&P500でも金でもない…FPが検証｢年初の100万が132万円になった｣2026年の"勝ち組"投資先の名前**
   日本語：要約：Yahoo!ニュースの報道では、関連銘柄とセクターを中心に日本株の物色がどう広がるかが焦点です。半導体、AI、ソフトバンクグループ、輸出関連、金融などの主力株が同じ方向に動けば、日経平均やTOPIXの動きにも継続性が出やすくなります。一方で一部の値がさ株だけが上昇している場合は、市場全体の広がりが弱い可能性があります。次に見るべき点は、円相場、米国ハイテク株先物、出来高、海外投資家の買い姿勢です。決算やレーティング変更が材料の場合は、同業他社への波及も確認したいところです。指数寄与度の高い銘柄だけでなく、中小型株や内需株にも買いが広がるかを見ると、相場の持続力を判断しやすくなります。
   中文：总结：相关公司和板块 反映日本股市当天的行业轮动和个股表现。对日股来说，指数变化往往由半导体、汽车、金融、商社和 SoftBank 等权重股共同决定。需要结合日元走势、海外科技股表现、日银政策预期和外资买卖，判断行情是单日事件驱动，还是更广泛的趋势延续。实盘上还要结合日元汇率、外资买卖、美国科技股隔夜表现以及期货盘变化判断。如果日经上涨主要依赖少数半导体权重股，后续容易受海外芯片消息影响；如果汽车、金融、商社和中小盘也同步走强，说明市场宽度更健康。
   📰 [Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUU9OREpFakJqUk90ajZnaHg4b0FqYUdMbkREUEtDVnJhOTFnSkRmZWhVSmtucEFhYWV3SzBsbFVjNlM5T0tJaGpfaTZCSmx6cG1oN0tfeWcxLW05dnZuSjVMeVg4cFBBZERydTVkWVhSa2ZqRGl3a3NrekpkU0dMZFh6UURvNlFW?oc=5)
-
-- **[2026.12.31] 東洋経済オンライン — 四季報お年玉銘柄ランキング①｢来期増益幅＆来期増益率｣半導体関連や自動車が拡大､ファンド関連が好調**
-  日本語：要約：東洋経済オンラインの報道では、関連銘柄とセクターを中心に日本株の物色がどう広がるかが焦点です。半導体、AI、ソフトバンクグループ、輸出関連、金融などの主力株が同じ方向に動けば、日経平均やTOPIXの動きにも継続性が出やすくなります。一方で一部の値がさ株だけが上昇している場合は、市場全体の広がりが弱い可能性があります。次に見るべき点は、円相場、米国ハイテク株先物、出来高、海外投資家の買い姿勢です。決算やレーティング変更が材料の場合は、同業他社への波及も確認したいところです。指数寄与度の高い銘柄だけでなく、中小型株や内需株にも買いが広がるかを見ると、相場の持続力を判断しやすくなります。
-  中文：总结：相关公司和板块 把日本市场的焦点集中到半导体和 AI 产业链。日股中东京电子、Advantest、Kioxia、SoftBank Group 等常被视为 AI 基础设施和全球芯片周期的映射。如果海外芯片业绩或 AI 资本开支继续超预期，日经指数可能继续由高权重半导体股推动；同时也要留意日元和海外资金流向。实盘上还要结合日元汇率、外资买卖、美国科技股隔夜表现以及期货盘变化判断。如果日经上涨主要依赖少数半导体权重股，后续容易受海外芯片消息影响；如果汽车、金融、商社和中小盘也同步走强，说明市场宽度更健康。
-  📰 [東洋経済オンライン](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8weXJiS3BUeTYtS1ZHTUpBTlJjWlZwc1RlMjdfc2ppZzBqX3NuX2xQbk9fTE9BQllfU05rWlBiWE4yWjd0VUdEdUN2VHNyQUdSVENuYm9Dd0xyaTZiVUxR?oc=5)
 
 ## 🌍 宏观经济与投资 / Macro & Investment
 
@@ -121,10 +121,10 @@
   中文：总结：相关公司和板块 正在影响美元、日元、美债收益率和全球风险资产定价。利率和汇率变化会通过折现率、企业融资成本和跨境资金流影响股票估值，尤其是高估值科技股和出口导向型日股。后续要观察 Fed 预期、美债收益率曲线、USD/JPY 以及黄金和比特币等避险/风险资产是否同步确认。实盘上要看该宏观信号是否同时影响美元、利率、商品和股指。如果美元与美债收益率继续上行，高估值科技股可能承压；如果黄金、原油或比特币与股市出现背离，则说明市场对通胀、避险或流动性的判断还不一致。
   📰 [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE81NDl4blFFSElxNmctN21oQlRHY1p2OXVFNmJYdjlYbjJJY2FWc3FkUEVOMWd4d01jVGpnM1lDXzQ5OVFyY2FqdnJ3QjVycURvU2FIdjJBU3MzQ3R5VHBTTU1MTEdkMy1idldvNmw2NzZvZ3E3WUE?oc=5)
 
-- **[2026.12.31] Longbridge — Year-End Overseas Markets: Sell Everything, Buy Only the US Dollar?**
-  English: Summary: Longbridge highlights a cross-asset signal tied to the relevant assets and sectors. This matters because rates, currencies, commodities, and crypto all change the discount-rate and liquidity backdrop for risk assets. Watch the relevant assets and sectors together with Treasury yields, USD/JPY, oil, gold, and major equity futures. If these indicators reinforce each other, the stock-market trend has stronger confirmation; if they diverge, investors may be rotating between growth, defensives, inflation hedges, and cash.
-  中文：总结：相关公司和板块 正在影响美元、日元、美债收益率和全球风险资产定价。利率和汇率变化会通过折现率、企业融资成本和跨境资金流影响股票估值，尤其是高估值科技股和出口导向型日股。后续要观察 Fed 预期、美债收益率曲线、USD/JPY 以及黄金和比特币等避险/风险资产是否同步确认。实盘上要看该宏观信号是否同时影响美元、利率、商品和股指。如果美元与美债收益率继续上行，高估值科技股可能承压；如果黄金、原油或比特币与股市出现背离，则说明市场对通胀、避险或流动性的判断还不一致。
-  📰 [Longbridge](https://news.google.com/rss/articles/CBMiUkFVX3lxTE84dGtHNnEwOWR5MWZqTkJVaFg4NFFYN2FTTzROLXhMa0o4ZUo4aGdaTy1QbXpCbXpKUFBsQS1ub2M0ZDlyQXE5a1RVNDhlR2xWQkE?oc=5)
+- **[2026.12.31] Mitrade — Market News Today Australia: Gold Nears US$3,500, US Dollar Hits 107 and Oil Falls for a Fifth Day**
+  English: Summary: Mitrade highlights a cross-asset signal tied to Gold, Oil. This matters because rates, currencies, commodities, and crypto all change the discount-rate and liquidity backdrop for risk assets. Watch Gold, Oil together with Treasury yields, USD/JPY, oil, gold, and major equity futures. If these indicators reinforce each other, the stock-market trend has stronger confirmation; if they diverge, investors may be rotating between growth, defensives, inflation hedges, and cash.
+  中文：总结：Gold、Oil 正在影响美元、日元、美债收益率和全球风险资产定价。利率和汇率变化会通过折现率、企业融资成本和跨境资金流影响股票估值，尤其是高估值科技股和出口导向型日股。后续要观察 Fed 预期、美债收益率曲线、USD/JPY 以及黄金和比特币等避险/风险资产是否同步确认。实盘上要看该宏观信号是否同时影响美元、利率、商品和股指。如果美元与美债收益率继续上行，高估值科技股可能承压；如果黄金、原油或比特币与股市出现背离，则说明市场对通胀、避险或流动性的判断还不一致。
+  📰 [Mitrade](https://news.google.com/rss/articles/CBMiswFBVV95cUxNN0xnX3VaMDlLTHJ4UFVDS1luLVNzRGYzWVBtV3dORmloV2Judl96YzV1X1hNbDd6ZlplVVJhVkN0QVlmTVJSUFdGOWM0X2dKRTNsbTNXWWVzaXZManVKYlJYU2dNTE85ckRfR1hxSnQxMFhxTjVWdDNySW5TTXpZMmJjeGlKX3RuMkZaRkZ3ZFNpdjhvb0pEZFcySDE4em1TTGJmV1VvbUtwMHZ3dUZjaDBvbw?oc=5)
 
 - **[2026.12.31] investingLive — investingLive Americas FX news wrap 30 Dec: It's a Wrap: Hawkish Fed minutes add to stock market woes**
   English: Summary: investingLive highlights a cross-asset signal tied to the relevant assets and sectors. This matters because rates, currencies, commodities, and crypto all change the discount-rate and liquidity backdrop for risk assets. Watch the relevant assets and sectors together with Treasury yields, USD/JPY, oil, gold, and major equity futures. If these indicators reinforce each other, the stock-market trend has stronger confirmation; if they diverge, investors may be rotating between growth, defensives, inflation hedges, and cash.
